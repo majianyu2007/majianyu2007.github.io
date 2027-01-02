@@ -1,0 +1,936 @@
+{
+  "schemaVersion": 1,
+  "shellVersion": "a33b13e2adfd",
+  "contentVersion": "e7c5e731ef41",
+  "pagefindVersion": "4516cfa02d47",
+  "friendCircleHash": "81418cf7a2db",
+  "latestPost": {
+    "slug": "genshin-abyss-sibling-and-the-sea-of-flowers",
+    "title": "我们终将重逢，但重逢的究竟是谁？从两位冰之女皇谈《原神》深渊血亲的身世",
+    "url": "/posts/genshin-abyss-sibling-and-the-sea-of-flowers/"
+  },
+  "routes": {
+    "/": "e914b630",
+    "/2/": "e456238b",
+    "/3/": "420983f2",
+    "/4/": "d09a8c9a",
+    "/404.html": "4ddabdca",
+    "/5/": "1a7c692a",
+    "/6/": "1b235147",
+    "/7/": "6ea8c03c",
+    "/about/": "c48aabb3",
+    "/archive/": "632389a2",
+    "/archives/": "75ec2d6e",
+    "/categories/": "e2c5a485",
+    "/categories/作业/": "15f44f34",
+    "/categories/作业/2/": "f1e57a86",
+    "/categories/教程/": "5e670c3c",
+    "/categories/教程/2/": "f30214e5",
+    "/categories/游戏/": "8750faed",
+    "/categories/笔记/": "2d8f7d34",
+    "/categories/笔记/2/": "becec117",
+    "/categories/论文阅读/": "4dcb03ea",
+    "/categories/论文阅读/2/": "cac08bcf",
+    "/categories/随笔/": "fdd1c4f8",
+    "/categories/项目文档/": "fc0e0821",
+    "/friends/": "3c098297",
+    "/google5595f29dfdc358ba.html": "47967e90",
+    "/offline/": "158debff",
+    "/posts/": "7518c2b5",
+    "/posts/2/": "624132b0",
+    "/posts/2026-year-in-review/": "158b4ec3",
+    "/posts/3/": "12f67eb7",
+    "/posts/4/": "4be117d6",
+    "/posts/5/": "3a5dec40",
+    "/posts/6/": "4659a25b",
+    "/posts/7/": "b4825e1b",
+    "/posts/c-lab-practice-2025-10-28-02/": "7fc7d3aa",
+    "/posts/c-lab-practice-2025-11-04-03/": "a39d33f8",
+    "/posts/c-lab-practice-2025-11-11-04/": "88b5d7ca",
+    "/posts/c-lab-practice-2025-12-02-05/": "38d9c4fe",
+    "/posts/c-lab-practice-2025-12-09-06/": "0d7dda81",
+    "/posts/c-lab-practice-2025-12-16-07/": "22e37c3b",
+    "/posts/c-lab-practice-2025-12-23-08/": "bd4b39d8",
+    "/posts/cudy-tr3000-immortalwrt-guide/": "4e148494",
+    "/posts/genshin-abyss-sibling-and-the-sea-of-flowers/": "91eef33f",
+    "/posts/js-org-free-domain-setup/": "329634a6",
+    "/posts/macos-kitty-terminal-customization-guide/": "0219fbb0",
+    "/posts/markdown-syntax-notes/": "b4a2e956",
+    "/posts/mathematical-modeling-methods-0001/": "82ec4937",
+    "/posts/matlab-notes-0001/": "621b5cc5",
+    "/posts/minecraft-pe-structure-block-guide/": "e4740e1a",
+    "/posts/openclaw-installation-and-configuration-guide/": "e134f5c7",
+    "/posts/paper-cvpr-2024-rsdet-rgbt-detection/": "28e9c742",
+    "/posts/paper-iccv-2025-m-specgene-rgbt-foundation-model/": "2e93d617",
+    "/posts/paper-icm-2024-problem-f-2409949/": "3770cc6e",
+    "/posts/paper-information-fusion-2025-dafusion/": "1f834824",
+    "/posts/paper-information-fusion-2025-ms2fusion/": "4d0716a6",
+    "/posts/paper-tcsvt-2024-mmi-det/": "fb2f3c84",
+    "/posts/paper-tcsvt-2025-t2ea/": "af901784",
+    "/posts/paper-tim-2021-stdfusionnet/": "d42f30e8",
+    "/posts/paper-tpami-2024-ivif-survey/": "401c0a84",
+    "/posts/paper-tpami-2025-rwkvfusion/": "1bf72873",
+    "/posts/paper-tpami-2026-cdtfusion/": "4fa40937",
+    "/posts/python-notes-0001/": "052c04db",
+    "/posts/python-notes-0002/": "0fb8c72e",
+    "/posts/python-notes-0003/": "0da5ce66",
+    "/posts/python-notes-0004-pytorch/": "bff10544",
+    "/posts/shandong-comprehensive-quality-evaluation-guide/": "268aeca3",
+    "/posts/slurm-job-submission-queue-management/": "9d898d65",
+    "/posts/utm-virtual-machine-guide/": "29116444",
+    "/posts/windows-python-environment-setup/": "c8f5dd2b",
+    "/posts/windows-rename-chinese-user-home-folder/": "4e300403",
+    "/posts/yolo26-multimodal-guide/": "876be126",
+    "/posts/zerocut-eq12-all-in-one-guide/": "f9a9457a",
+    "/rss/": "dcae4b0b",
+    "/search/": "7de0b8f1",
+    "/tags/": "1ba19466",
+    "/tags/ai-agent/": "1b81f0b2",
+    "/tags/ai/": "3fc8eb98",
+    "/tags/all-in-one/": "bcd6bdbe",
+    "/tags/anaconda/": "cd6830ca",
+    "/tags/cvpr/": "ff6c1347",
+    "/tags/c语言/": "e4017bb6",
+    "/tags/c语言/2/": "9813b9ad",
+    "/tags/iccv/": "7ce8bf94",
+    "/tags/icm/": "68319a01",
+    "/tags/immortalwrt/": "6d2bf5e5",
+    "/tags/information-fusion/": "602bf52c",
+    "/tags/ios/": "31da8cf8",
+    "/tags/ipv6/": "913108e3",
+    "/tags/ivif/": "24762d12",
+    "/tags/js.org/": "e9477544",
+    "/tags/kitty/": "ccf339cb",
+    "/tags/linux/": "c41decbb",
+    "/tags/macos/": "e3e43140",
+    "/tags/markdown/": "3e181f5a",
+    "/tags/matlab/": "69413748",
+    "/tags/minecraft/": "4da54aa2",
+    "/tags/openclaw/": "05785f98",
+    "/tags/openwrt/": "e618a775",
+    "/tags/pve/": "041bc509",
+    "/tags/pycharm/": "9f70f19a",
+    "/tags/python/": "414d0c5a",
+    "/tags/pytorch/": "883cff34",
+    "/tags/rgb-ir/": "15ba8af9",
+    "/tags/rgbt目标检测/": "04bd1b26",
+    "/tags/rgbt视觉/": "e4b60c87",
+    "/tags/rwkv/": "c730cc29",
+    "/tags/slurm/": "e94a1082",
+    "/tags/tcsvt/": "cc80dbf3",
+    "/tags/tim/": "6e994047",
+    "/tags/tpami/": "22d89809",
+    "/tags/utm/": "e298f346",
+    "/tags/windows/": "bd39003e",
+    "/tags/wsl/": "bd8ebf87",
+    "/tags/yolo/": "b0ee3862",
+    "/tags/作业实践/": "383172ba",
+    "/tags/作业实践/2/": "15e89e1a",
+    "/tags/作业调度/": "aa91bcc4",
+    "/tags/入门/": "b35c993a",
+    "/tags/入门/2/": "7b12f40b",
+    "/tags/入门/3/": "0b67b49f",
+    "/tags/内存模型/": "e40cdcec",
+    "/tags/最佳实践/": "fa64e713",
+    "/tags/写作工具/": "80996d9c",
+    "/tags/函数/": "973ebbfd",
+    "/tags/剧情考据/": "0ca1e8d5",
+    "/tags/原神/": "f60c3432",
+    "/tags/双流网络/": "c8e60883",
+    "/tags/因提瓦特/": "f2c2bceb",
+    "/tags/图像融合/": "3ba111df",
+    "/tags/图像融合综述/": "acac3b57",
+    "/tags/坎瑞亚/": "c76f098f",
+    "/tags/域名/": "f4c59c9a",
+    "/tags/基础模型/": "da9a2ca3",
+    "/tags/填报指南/": "fc54dc8b",
+    "/tags/多光谱/": "c1e9bd3e",
+    "/tags/多模态/": "3f5105c8",
+    "/tags/多模态融合/": "57d0752e",
+    "/tags/大学生活/": "98cfcce3",
+    "/tags/学习笔记/": "473cfaf0",
+    "/tags/学习笔记/2/": "57d7ca9c",
+    "/tags/安装配置/": "67ea9f46",
+    "/tags/实操/": "fd7b20a0",
+    "/tags/实用信息/": "d70aebb6",
+    "/tags/实践/": "3e1d43a9",
+    "/tags/实验报告/": "14498c75",
+    "/tags/实验报告/2/": "ba22b473",
+    "/tags/对比学习/": "9a2ab790",
+    "/tags/山东/": "b3d75be7",
+    "/tags/工程计算/": "b6c28add",
+    "/tags/年终回顾/": "effa5610",
+    "/tags/建模方法/": "03ffff19",
+    "/tags/开发环境/": "095d297e",
+    "/tags/折腾/": "7075e762",
+    "/tags/指针/": "f75f7e6c",
+    "/tags/排错/": "b10db7b2",
+    "/tags/控制结构/": "b8670d59",
+    "/tags/教程/": "58fa4e02",
+    "/tags/教程/2/": "c78d281e",
+    "/tags/教程/3/": "7f14f02b",
+    "/tags/数值计算/": "2a28f3ce",
+    "/tags/数学建模/": "0acbcc88",
+    "/tags/数组/": "3b6ad776",
+    "/tags/文件操作/": "82d3d071",
+    "/tags/方法解析/": "66beb207",
+    "/tags/方法解析/2/": "cf3fe15e",
+    "/tags/显著性检测/": "93cbe28b",
+    "/tags/校园网/": "0f183a38",
+    "/tags/深度学习/": "163815c1",
+    "/tags/游戏创作/": "b840dc7b",
+    "/tags/状态空间模型/": "71fef688",
+    "/tags/用户目录/": "dd36309e",
+    "/tags/目标感知/": "49b184b0",
+    "/tags/目标检测/": "9ba039d6",
+    "/tags/硬件/": "34882c3c",
+    "/tags/科研/": "6395b797",
+    "/tags/程序设计/": "80eea02e",
+    "/tags/程序设计/2/": "19bb726a",
+    "/tags/竞赛准备/": "49241f8f",
+    "/tags/竞赛研究/": "ce9a3d11",
+    "/tags/系统配置/": "0fa83aa6",
+    "/tags/红外可见光融合/": "0113ea48",
+    "/tags/终端/": "0a79a9f8",
+    "/tags/结构体/": "5d9d4c99",
+    "/tags/结构方块/": "740693b6",
+    "/tags/综合素质评价/": "9533c281",
+    "/tags/综述解读/": "ac719d7c",
+    "/tags/编程基础/": "0a0334a2",
+    "/tags/网站部署/": "1a8ccbe3",
+    "/tags/自动化/": "a2fe9d43",
+    "/tags/虚拟化/": "925b10e1",
+    "/tags/虚拟机/": "d93d688f",
+    "/tags/融合实验/": "863aeae9",
+    "/tags/论文阅读/": "86cd60e5",
+    "/tags/论文阅读/2/": "880922ef",
+    "/tags/语义分割/": "6be8d78e",
+    "/tags/跨域学习/": "1dc6ccf5",
+    "/tags/路由器/": "86c1abaa",
+    "/tags/运维/": "1200a753",
+    "/tags/进阶/": "bae75946",
+    "/tags/退化鲁棒/": "602013c0",
+    "/tags/问题分析/": "66bf3dfe",
+    "/tags/降临者/": "b352f91e",
+    "/tags/集群计算/": "cf0ed1fe",
+    "/tags/零刻-eq-12/": "810c2315",
+    "/tags/项目维护/": "1362c9e4",
+    "/tags/高考/": "25d456c3"
+  },
+  "pageInfo": {
+    "/2/": {
+      "title": "文章（第 2 页）"
+    },
+    "/3/": {
+      "title": "文章（第 3 页）"
+    },
+    "/4/": {
+      "title": "文章（第 4 页）"
+    },
+    "/404.html": {
+      "title": "404 未找到"
+    },
+    "/5/": {
+      "title": "文章（第 5 页）"
+    },
+    "/6/": {
+      "title": "文章（第 6 页）"
+    },
+    "/7/": {
+      "title": "文章（第 7 页）"
+    },
+    "/about/": {
+      "title": "关于"
+    },
+    "/archive/": {
+      "title": "归档"
+    },
+    "/archives/": {
+      "title": "归档"
+    },
+    "/categories/": {
+      "title": "分类"
+    },
+    "/categories/作业/2/": {
+      "title": "作业（第 2 页）"
+    },
+    "/categories/作业/": {
+      "title": "作业"
+    },
+    "/categories/教程/2/": {
+      "title": "教程（第 2 页）"
+    },
+    "/categories/教程/": {
+      "title": "教程"
+    },
+    "/categories/游戏/": {
+      "title": "游戏"
+    },
+    "/categories/笔记/2/": {
+      "title": "笔记（第 2 页）"
+    },
+    "/categories/笔记/": {
+      "title": "笔记"
+    },
+    "/categories/论文阅读/2/": {
+      "title": "论文阅读（第 2 页）"
+    },
+    "/categories/论文阅读/": {
+      "title": "论文阅读"
+    },
+    "/categories/随笔/": {
+      "title": "随笔"
+    },
+    "/categories/项目文档/": {
+      "title": "项目文档"
+    },
+    "/friends/": {
+      "title": "友链"
+    },
+    "/google5595f29dfdc358ba.html": {
+      "title": "/google5595f29dfdc358ba.html"
+    },
+    "/": {
+      "title": "首页"
+    },
+    "/offline/": {
+      "title": "离线阅读"
+    },
+    "/posts/2/": {
+      "title": "文章（第 2 页）"
+    },
+    "/posts/2026-year-in-review/": {
+      "title": "2026 年终回顾｜十九岁（年终回顾 · 2026）",
+      "category": "随笔"
+    },
+    "/posts/3/": {
+      "title": "文章（第 3 页）"
+    },
+    "/posts/4/": {
+      "title": "文章（第 4 页）"
+    },
+    "/posts/5/": {
+      "title": "文章（第 5 页）"
+    },
+    "/posts/6/": {
+      "title": "文章（第 6 页）"
+    },
+    "/posts/7/": {
+      "title": "文章（第 7 页）"
+    },
+    "/posts/c-lab-practice-2025-10-28-02/": {
+      "title": "2025.10.28 C语言程序设计上机实习二（C 语言上机 · 02）",
+      "category": "作业"
+    },
+    "/posts/c-lab-practice-2025-11-04-03/": {
+      "title": "2025.11.04 C语言程序设计上机实习三（C 语言上机 · 03）",
+      "category": "作业"
+    },
+    "/posts/c-lab-practice-2025-11-11-04/": {
+      "title": "2025.11.11 C语言程序设计上机实习四（C 语言上机 · 04）",
+      "category": "作业"
+    },
+    "/posts/c-lab-practice-2025-12-02-05/": {
+      "title": "2025.12.02 C语言程序设计上机实习五（C 语言上机 · 05）",
+      "category": "作业"
+    },
+    "/posts/c-lab-practice-2025-12-09-06/": {
+      "title": "2025.12.09 C语言程序设计上机实习六（C 语言上机 · 06）",
+      "category": "作业"
+    },
+    "/posts/c-lab-practice-2025-12-16-07/": {
+      "title": "2025.12.16 C语言程序设计上机实习七（C 语言上机 · 07）",
+      "category": "作业"
+    },
+    "/posts/c-lab-practice-2025-12-23-08/": {
+      "title": "2025.12.23 C语言程序设计上机实习八（C 语言上机 · 08）",
+      "category": "作业"
+    },
+    "/posts/cudy-tr3000-immortalwrt-guide/": {
+      "title": "西农宿舍校园网 OpenWrt 折腾不完全指北",
+      "category": "教程"
+    },
+    "/posts/genshin-abyss-sibling-and-the-sea-of-flowers/": {
+      "title": "我们终将重逢，但重逢的究竟是谁？从两位冰之女皇谈《原神》深渊血亲的身世（原神 · 剧情考据）",
+      "category": "游戏"
+    },
+    "/posts/": {
+      "title": "文章"
+    },
+    "/posts/js-org-free-domain-setup/": {
+      "title": "js.org free domain",
+      "category": "教程"
+    },
+    "/posts/macos-kitty-terminal-customization-guide/": {
+      "title": "macOS Kitty 0.51 从零配置指北：暖色自适应主题、左侧竖栏与高效工作流（macOS · Kitty）",
+      "category": "教程"
+    },
+    "/posts/markdown-syntax-notes/": {
+      "title": "Markdown学习笔记",
+      "category": "笔记"
+    },
+    "/posts/mathematical-modeling-methods-0001/": {
+      "title": "数学建模方法0001（数学建模 · 01）",
+      "category": "笔记"
+    },
+    "/posts/matlab-notes-0001/": {
+      "title": "MATLAB基础作业其一（MATLAB · 01）",
+      "category": "笔记"
+    },
+    "/posts/minecraft-pe-structure-block-guide/": {
+      "title": "Usage of Structure Block in Minecraft PE",
+      "category": "教程"
+    },
+    "/posts/openclaw-installation-and-configuration-guide/": {
+      "title": "OpenClaw 从安装到稳定运行：超详细配置教程（Debian/Ubuntu/WSL，含工具权限/浏览器/通道/排错）",
+      "category": "教程"
+    },
+    "/posts/paper-cvpr-2024-rsdet-rgbt-detection/": {
+      "title": "RSDet_去除再选择：一种用于 RGB - 红外目标检测的由粗到精融合视角（CVPR 2024）",
+      "category": "论文阅读"
+    },
+    "/posts/paper-iccv-2025-m-specgene-rgbt-foundation-model/": {
+      "title": "M-SpecGene：面向 RGBT 多光谱视觉的通用基础模型（ICCV 2025）",
+      "category": "论文阅读"
+    },
+    "/posts/paper-icm-2024-problem-f-2409949/": {
+      "title": "Problem F · 2409949（ICM 2024）",
+      "category": "论文阅读"
+    },
+    "/posts/paper-information-fusion-2025-dafusion/": {
+      "title": "DAFusion：面向退化场景的红外与可见光图像融合网络（Information Fusion 2025）",
+      "category": "论文阅读"
+    },
+    "/posts/paper-information-fusion-2025-ms2fusion/": {
+      "title": "MS2Fusion：多重光谱状态空间特征融合（Inf. Fusion 2025）",
+      "category": "论文阅读"
+    },
+    "/posts/paper-tcsvt-2024-mmi-det/": {
+      "title": "MMI-Det：探索可见光与红外目标检测的多模态融合（TCSVT 2024）",
+      "category": "论文阅读"
+    },
+    "/posts/paper-tcsvt-2025-t2ea/": {
+      "title": "T²EA：目标感知泰勒展开近似网络（TCSVT 2025）",
+      "category": "论文阅读"
+    },
+    "/posts/paper-tim-2021-stdfusionnet/": {
+      "title": "STDFusionNet：基于显著目标检测的红外-可见光图像融合网络（TIM 2021）",
+      "category": "论文阅读"
+    },
+    "/posts/paper-tpami-2024-ivif-survey/": {
+      "title": "IVIF任务进展和应用概述：从数据兼容性到任务适配性（TPAMI 2024）",
+      "category": "论文阅读"
+    },
+    "/posts/paper-tpami-2025-rwkvfusion/": {
+      "title": "RWKVFusion：利用统一语言与掩码引导的高效图像融合网络（TPAMI 2025）",
+      "category": "论文阅读"
+    },
+    "/posts/paper-tpami-2026-cdtfusion/": {
+      "title": "CDTFusion：跨域与跨任务协同的红外-可见光图像融合方法（TPAMI 2026）",
+      "category": "论文阅读"
+    },
+    "/posts/python-notes-0001/": {
+      "title": "Python学习笔记其一（Python 基础 · 01）",
+      "category": "笔记"
+    },
+    "/posts/python-notes-0002/": {
+      "title": "Python学习笔记其二（Python 基础 · 02）",
+      "category": "笔记"
+    },
+    "/posts/python-notes-0003/": {
+      "title": "Python学习笔记其三（PyTorch · 01）",
+      "category": "笔记"
+    },
+    "/posts/python-notes-0004-pytorch/": {
+      "title": "Python学习笔记其四（PyTorch · 02）",
+      "category": "笔记"
+    },
+    "/posts/shandong-comprehensive-quality-evaluation-guide/": {
+      "title": "山东省综合素质评价填报指北（综评填报）",
+      "category": "教程"
+    },
+    "/posts/slurm-job-submission-queue-management/": {
+      "title": "Slurm 使用入门教程（HPC · Slurm）",
+      "category": "教程"
+    },
+    "/posts/utm-virtual-machine-guide/": {
+      "title": "UTM Virtual Machine（UTM · iOS）",
+      "category": "教程"
+    },
+    "/posts/windows-python-environment-setup/": {
+      "title": "Windows下的Python环境配置（Windows · Python）",
+      "category": "教程"
+    },
+    "/posts/windows-rename-chinese-user-home-folder/": {
+      "title": "将Windows中文用户主文件夹修改为英文（Windows 配置）",
+      "category": "教程"
+    },
+    "/posts/yolo26-multimodal-guide/": {
+      "title": "YOLO26-MultiModal 单模态改双模态（项目笔记）",
+      "category": "项目文档"
+    },
+    "/posts/zerocut-eq12-all-in-one-guide/": {
+      "title": "零刻EQ12迷你主机All In One完整配置指南（PVE / All In One）",
+      "category": "教程"
+    },
+    "/rss/": {
+      "title": "订阅与通知"
+    },
+    "/search/": {
+      "title": "搜索"
+    },
+    "/tags/ai-agent/": {
+      "title": "标签：AI Agent"
+    },
+    "/tags/ai/": {
+      "title": "标签：AI"
+    },
+    "/tags/all-in-one/": {
+      "title": "标签：All In One"
+    },
+    "/tags/anaconda/": {
+      "title": "标签：Anaconda"
+    },
+    "/tags/cvpr/": {
+      "title": "标签：CVPR"
+    },
+    "/tags/c语言/2/": {
+      "title": "标签：C语言（第 2 页）"
+    },
+    "/tags/c语言/": {
+      "title": "标签：C语言"
+    },
+    "/tags/iccv/": {
+      "title": "标签：ICCV"
+    },
+    "/tags/icm/": {
+      "title": "标签：ICM"
+    },
+    "/tags/immortalwrt/": {
+      "title": "标签：ImmortalWrt"
+    },
+    "/tags/": {
+      "title": "标签"
+    },
+    "/tags/information-fusion/": {
+      "title": "标签：Information Fusion"
+    },
+    "/tags/ios/": {
+      "title": "标签：iOS"
+    },
+    "/tags/ipv6/": {
+      "title": "标签：IPv6"
+    },
+    "/tags/ivif/": {
+      "title": "标签：IVIF"
+    },
+    "/tags/js.org/": {
+      "title": "标签：JS.ORG"
+    },
+    "/tags/kitty/": {
+      "title": "标签：Kitty"
+    },
+    "/tags/linux/": {
+      "title": "标签：Linux"
+    },
+    "/tags/macos/": {
+      "title": "标签：macOS"
+    },
+    "/tags/markdown/": {
+      "title": "标签：Markdown"
+    },
+    "/tags/matlab/": {
+      "title": "标签：MATLAB"
+    },
+    "/tags/minecraft/": {
+      "title": "标签：Minecraft"
+    },
+    "/tags/openclaw/": {
+      "title": "标签：OpenClaw"
+    },
+    "/tags/openwrt/": {
+      "title": "标签：OpenWrt"
+    },
+    "/tags/pve/": {
+      "title": "标签：PVE"
+    },
+    "/tags/pycharm/": {
+      "title": "标签：PyCharm"
+    },
+    "/tags/python/": {
+      "title": "标签：Python"
+    },
+    "/tags/pytorch/": {
+      "title": "标签：PyTorch"
+    },
+    "/tags/rgb-ir/": {
+      "title": "标签：RGB-IR"
+    },
+    "/tags/rgbt目标检测/": {
+      "title": "标签：RGBT目标检测"
+    },
+    "/tags/rgbt视觉/": {
+      "title": "标签：RGBT视觉"
+    },
+    "/tags/rwkv/": {
+      "title": "标签：RWKV"
+    },
+    "/tags/slurm/": {
+      "title": "标签：Slurm"
+    },
+    "/tags/tcsvt/": {
+      "title": "标签：TCSVT"
+    },
+    "/tags/tim/": {
+      "title": "标签：TIM"
+    },
+    "/tags/tpami/": {
+      "title": "标签：TPAMI"
+    },
+    "/tags/utm/": {
+      "title": "标签：UTM"
+    },
+    "/tags/windows/": {
+      "title": "标签：Windows"
+    },
+    "/tags/wsl/": {
+      "title": "标签：WSL"
+    },
+    "/tags/yolo/": {
+      "title": "标签：YOLO"
+    },
+    "/tags/作业实践/2/": {
+      "title": "标签：作业实践（第 2 页）"
+    },
+    "/tags/作业实践/": {
+      "title": "标签：作业实践"
+    },
+    "/tags/作业调度/": {
+      "title": "标签：作业调度"
+    },
+    "/tags/入门/2/": {
+      "title": "标签：入门（第 2 页）"
+    },
+    "/tags/入门/3/": {
+      "title": "标签：入门（第 3 页）"
+    },
+    "/tags/入门/": {
+      "title": "标签：入门"
+    },
+    "/tags/内存模型/": {
+      "title": "标签：内存模型"
+    },
+    "/tags/写作工具/": {
+      "title": "标签：写作工具"
+    },
+    "/tags/函数/": {
+      "title": "标签：函数"
+    },
+    "/tags/剧情考据/": {
+      "title": "标签：剧情考据"
+    },
+    "/tags/原神/": {
+      "title": "标签：原神"
+    },
+    "/tags/双流网络/": {
+      "title": "标签：双流网络"
+    },
+    "/tags/因提瓦特/": {
+      "title": "标签：因提瓦特"
+    },
+    "/tags/图像融合/": {
+      "title": "标签：图像融合"
+    },
+    "/tags/图像融合综述/": {
+      "title": "标签：图像融合综述"
+    },
+    "/tags/坎瑞亚/": {
+      "title": "标签：坎瑞亚"
+    },
+    "/tags/域名/": {
+      "title": "标签：域名"
+    },
+    "/tags/基础模型/": {
+      "title": "标签：基础模型"
+    },
+    "/tags/填报指南/": {
+      "title": "标签：填报指南"
+    },
+    "/tags/多光谱/": {
+      "title": "标签：多光谱"
+    },
+    "/tags/多模态/": {
+      "title": "标签：多模态"
+    },
+    "/tags/多模态融合/": {
+      "title": "标签：多模态融合"
+    },
+    "/tags/大学生活/": {
+      "title": "标签：大学生活"
+    },
+    "/tags/学习笔记/2/": {
+      "title": "标签：学习笔记（第 2 页）"
+    },
+    "/tags/学习笔记/": {
+      "title": "标签：学习笔记"
+    },
+    "/tags/安装配置/": {
+      "title": "标签：安装配置"
+    },
+    "/tags/实操/": {
+      "title": "标签：实操"
+    },
+    "/tags/实用信息/": {
+      "title": "标签：实用信息"
+    },
+    "/tags/实践/": {
+      "title": "标签：实践"
+    },
+    "/tags/实验报告/2/": {
+      "title": "标签：实验报告（第 2 页）"
+    },
+    "/tags/实验报告/": {
+      "title": "标签：实验报告"
+    },
+    "/tags/对比学习/": {
+      "title": "标签：对比学习"
+    },
+    "/tags/山东/": {
+      "title": "标签：山东"
+    },
+    "/tags/工程计算/": {
+      "title": "标签：工程计算"
+    },
+    "/tags/年终回顾/": {
+      "title": "标签：年终回顾"
+    },
+    "/tags/建模方法/": {
+      "title": "标签：建模方法"
+    },
+    "/tags/开发环境/": {
+      "title": "标签：开发环境"
+    },
+    "/tags/折腾/": {
+      "title": "标签：折腾"
+    },
+    "/tags/指针/": {
+      "title": "标签：指针"
+    },
+    "/tags/排错/": {
+      "title": "标签：排错"
+    },
+    "/tags/控制结构/": {
+      "title": "标签：控制结构"
+    },
+    "/tags/教程/2/": {
+      "title": "标签：教程（第 2 页）"
+    },
+    "/tags/教程/3/": {
+      "title": "标签：教程（第 3 页）"
+    },
+    "/tags/教程/": {
+      "title": "标签：教程"
+    },
+    "/tags/数值计算/": {
+      "title": "标签：数值计算"
+    },
+    "/tags/数学建模/": {
+      "title": "标签：数学建模"
+    },
+    "/tags/数组/": {
+      "title": "标签：数组"
+    },
+    "/tags/文件操作/": {
+      "title": "标签：文件操作"
+    },
+    "/tags/方法解析/2/": {
+      "title": "标签：方法解析（第 2 页）"
+    },
+    "/tags/方法解析/": {
+      "title": "标签：方法解析"
+    },
+    "/tags/显著性检测/": {
+      "title": "标签：显著性检测"
+    },
+    "/tags/最佳实践/": {
+      "title": "标签：最佳实践"
+    },
+    "/tags/校园网/": {
+      "title": "标签：校园网"
+    },
+    "/tags/深度学习/": {
+      "title": "标签：深度学习"
+    },
+    "/tags/游戏创作/": {
+      "title": "标签：游戏创作"
+    },
+    "/tags/状态空间模型/": {
+      "title": "标签：状态空间模型"
+    },
+    "/tags/用户目录/": {
+      "title": "标签：用户目录"
+    },
+    "/tags/目标感知/": {
+      "title": "标签：目标感知"
+    },
+    "/tags/目标检测/": {
+      "title": "标签：目标检测"
+    },
+    "/tags/硬件/": {
+      "title": "标签：硬件"
+    },
+    "/tags/科研/": {
+      "title": "标签：科研"
+    },
+    "/tags/程序设计/2/": {
+      "title": "标签：程序设计（第 2 页）"
+    },
+    "/tags/程序设计/": {
+      "title": "标签：程序设计"
+    },
+    "/tags/竞赛准备/": {
+      "title": "标签：竞赛准备"
+    },
+    "/tags/竞赛研究/": {
+      "title": "标签：竞赛研究"
+    },
+    "/tags/系统配置/": {
+      "title": "标签：系统配置"
+    },
+    "/tags/红外可见光融合/": {
+      "title": "标签：红外可见光融合"
+    },
+    "/tags/终端/": {
+      "title": "标签：终端"
+    },
+    "/tags/结构体/": {
+      "title": "标签：结构体"
+    },
+    "/tags/结构方块/": {
+      "title": "标签：结构方块"
+    },
+    "/tags/综合素质评价/": {
+      "title": "标签：综合素质评价"
+    },
+    "/tags/综述解读/": {
+      "title": "标签：综述解读"
+    },
+    "/tags/编程基础/": {
+      "title": "标签：编程基础"
+    },
+    "/tags/网站部署/": {
+      "title": "标签：网站部署"
+    },
+    "/tags/自动化/": {
+      "title": "标签：自动化"
+    },
+    "/tags/虚拟化/": {
+      "title": "标签：虚拟化"
+    },
+    "/tags/虚拟机/": {
+      "title": "标签：虚拟机"
+    },
+    "/tags/融合实验/": {
+      "title": "标签：融合实验"
+    },
+    "/tags/论文阅读/2/": {
+      "title": "标签：论文阅读（第 2 页）"
+    },
+    "/tags/论文阅读/": {
+      "title": "标签：论文阅读"
+    },
+    "/tags/语义分割/": {
+      "title": "标签：语义分割"
+    },
+    "/tags/跨域学习/": {
+      "title": "标签：跨域学习"
+    },
+    "/tags/路由器/": {
+      "title": "标签：路由器"
+    },
+    "/tags/运维/": {
+      "title": "标签：运维"
+    },
+    "/tags/进阶/": {
+      "title": "标签：进阶"
+    },
+    "/tags/退化鲁棒/": {
+      "title": "标签：退化鲁棒"
+    },
+    "/tags/问题分析/": {
+      "title": "标签：问题分析"
+    },
+    "/tags/降临者/": {
+      "title": "标签：降临者"
+    },
+    "/tags/集群计算/": {
+      "title": "标签：集群计算"
+    },
+    "/tags/零刻-eq-12/": {
+      "title": "标签：零刻EQ12"
+    },
+    "/tags/项目维护/": {
+      "title": "标签：项目维护"
+    },
+    "/tags/高考/": {
+      "title": "标签：高考"
+    }
+  },
+  "readingAssets": [
+    "/_astro/ClientRouter.astro_astro_type_script_index_0_lang.BVPh_98_.js",
+    "/_astro/Footer.7f525c0a.css",
+    "/_astro/KaTeX_AMS-Regular.BQhdFMY1.woff2",
+    "/_astro/KaTeX_Caligraphic-Bold.Dq_IR9rO.woff2",
+    "/_astro/KaTeX_Caligraphic-Regular.Di6jR-x-.woff2",
+    "/_astro/KaTeX_Fraktur-Bold.CL6g_b3V.woff2",
+    "/_astro/KaTeX_Fraktur-Regular.CTYiF6lA.woff2",
+    "/_astro/KaTeX_Main-Bold.Cx986IdX.woff2",
+    "/_astro/KaTeX_Main-BoldItalic.DxDJ3AOS.woff2",
+    "/_astro/KaTeX_Main-Italic.NWA7e6Wa.woff2",
+    "/_astro/KaTeX_Main-Regular.B22Nviop.woff2",
+    "/_astro/KaTeX_Math-BoldItalic.CZnvNsCZ.woff2",
+    "/_astro/KaTeX_Math-Italic.t53AETM-.woff2",
+    "/_astro/KaTeX_SansSerif-Bold.D1sUS0GD.woff2",
+    "/_astro/KaTeX_SansSerif-Italic.C3H0VqGB.woff2",
+    "/_astro/KaTeX_SansSerif-Regular.DDBCnlJ7.woff2",
+    "/_astro/KaTeX_Script-Regular.D3wIWfF6.woff2",
+    "/_astro/KaTeX_Size1-Regular.mCD8mA8B.woff2",
+    "/_astro/KaTeX_Size2-Regular.Dy4dx90m.woff2",
+    "/_astro/KaTeX_Size4-Regular.Dl5lxZxV.woff2",
+    "/_astro/KaTeX_Typewriter-Regular.CO6r4hn1.woff2",
+    "/_astro/Layout.astro_astro_type_script_index_0_lang.ChLmQMyo.js",
+    "/_astro/SearchModal.astro_astro_type_script_index_0_lang.Dv_mdYbZ.js",
+    "/_astro/TableOfContents.astro_astro_type_script_index_0_lang.CPAm_TnJ.js",
+    "/_astro/about.5s6ir-97.css",
+    "/_astro/browser.CzD7c1cM.js",
+    "/_astro/callouts.BMMgkuQC.css",
+    "/_astro/diagrams.wreoRv4s.css",
+    "/_astro/excalifont-latin.DBEDukyo.woff2",
+    "/_astro/fonts/lxgw-wenkai-medium-0.098877b2ad23.woff2",
+    "/_astro/fonts/lxgw-wenkai-medium-1.d7af3a6e96ae.woff2",
+    "/_astro/fonts/lxgw-wenkai-medium-2.b8956e1145fa.woff2",
+    "/_astro/fonts/lxgw-wenkai-regular-0.bf01b2f86c82.woff2",
+    "/_astro/fonts/lxgw-wenkai-regular-1.ca16fc125659.woff2",
+    "/_astro/fonts/lxgw-wenkai-regular-2.1172ad3653ba.woff2",
+    "/_astro/fonts/lxgw-wenkai-regular-3.0a11ac3df2b3.woff2",
+    "/_astro/fonts/lxgw-wenkai-regular-4.b13b2a384268.woff2",
+    "/_astro/fonts/lxgw-wenkai-regular-5.269e2818d714.woff2",
+    "/_astro/fonts/maple-mono-code.4e75cd1fb7b61a6b.woff2",
+    "/_astro/fonts/xiaolai-ui.97608aca88980faa.woff2",
+    "/_astro/index.1be4WaXX.css",
+    "/_astro/index.Bn9sHSvZ.css",
+    "/_astro/index.CXKj0cPZ.css",
+    "/_astro/index.DhAUR1va.css",
+    "/_astro/index.astro_astro_type_script_index_0_lang.BuqLq1rY.js",
+    "/_astro/index.astro_astro_type_script_index_0_lang.CXN555n9.js",
+    "/_astro/index.astro_astro_type_script_index_0_lang.DMpnLwOt.js",
+    "/_astro/index.astro_astro_type_script_index_0_lang.ZxeXOSJX.js",
+    "/_astro/katex.min.DyJlxyl5.css",
+    "/_astro/preload-helper.C_TS3VOc.js",
+    "/_astro/search.CG7mrgVd.css",
+    "/_astro/search.astro_astro_type_script_index_0_lang.BJ2u6OH2.js",
+    "/_astro/source-serif-4-latin-italic.CkN6c1cg.woff2",
+    "/_astro/source-serif-4-latin.BNk_--v2.woff2",
+    "/_astro/ui-core.DF4eVgQO.js"
+  ]
+}

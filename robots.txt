@@ -1,0 +1,31 @@
+# Robots & AI Search Crawler Policy for mjy.js.org
+# Machine-readable site index for LLMs: https://mjy.js.org/llms.txt
+# Full Markdown knowledge corpus for LLMs: https://mjy.js.org/llms-full.txt
+
+User-agent: *
+Allow: /
+Disallow: /offline/
+
+# Explicitly welcome AI search & retrieval crawlers for accurate citation (GEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://mjy.js.org/sitemap-index.xml
